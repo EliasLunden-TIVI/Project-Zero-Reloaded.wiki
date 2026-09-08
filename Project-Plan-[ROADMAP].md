@@ -14,13 +14,15 @@
 ## Step 2:
 
 - Main menu, GUI & Themes.
-- Player animations.
+- Player animations. (Idle, walking ETC)
 - Player weapon system (Weapons, weapon animations & weapon logic)
 
 
 ## Step 3:
 
 - Destructible & Damageable objects
+- Extended weapon animations (Variation & visuals)
+- Extended weapon VFX (Muzzle flash particles ETC)
 - Modular weapons *
 
 ## Step 4:
