@@ -1,10 +1,10 @@
-Rough Roadmap:
+# Rough Roadmap:
 
->[!NOTE]
-> Previous elements used in the creation of the ["Prototype"](https://github.com/Tivipt/Project-ZERO) have been used to create these systems, but have been improved in logic and code quality.
-
->[!NOTE]
+>[!TIP]
 > Steps and features have been sorted by importance. (Most important things first, less important last)
+
+>[!WARNING]
+> Steps marked with a asterisk `*` are not critical or required. They may be skipped or completed at a later time / step.
 
 ## Step 1:
 
@@ -16,22 +16,29 @@ Rough Roadmap:
 - Main menu, GUI & Themes.
 - Player animations.
 - Player weapon system (Weapons, weapon animations & weapon logic)
-- Destructible & Damageable objects
 
 
 ## Step 3:
 
-- Enemy AI (Movement, attacking & navigation)
-- Gameplay levels (Stages & Level select)
+- Destructible & Damageable objects
+- Modular weapons *
 
 ## Step 4:
 
+- Enemy AI (Movement, attacking & navigation)
+- Gameplay levels (Stages & Level select)
+
+## Step 5:
+
 - QA (Bug fixing, smoothing & gameplay tweaks)
 - Extended documentation
-- More content
+- More content *
 
 ## Miscelanious features:
 
-- Project release (Itch.IO)
+- Project release (Itch.IO) *
 - Audio creation (Music & SFX)
-- Extra animations 
+- Extra animations *
+
+>[!NOTE]
+> Previous elements used in the creation of the ["Prototype"](https://github.com/Tivipt/Project-ZERO) have been used to create these systems, but have been improved in logic and code quality.
