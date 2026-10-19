@@ -19,11 +19,42 @@ Handguns are quick and nimble weapons, but use weaker ammunition and are less ac
 
 ### 92FSX
 
-_One of the original "Wonder nine" handguns, the 92FS has been used by multiple different militaries, police forces and organizations during its long lifetime. This weapon is a model X variant, having improved ergonomics, tritium sights, a full sized frame with a picattiny rail, a milled slide for optics, and a threaded barrel for muzzle devices._
+_One of the original "Wonder nine" handguns, the 92FS has been used by multiple different militaries, police forces and organizations during its long lifetime. This weapon is a model X variant, having improved ergonomics, tritium sights, a full sized frame with a picattiny rail, a milled slide for optics, and an threaded barrel for muzzle devices._
+
+#### Gallery
+
+![alt](https://github.com/EliasLunden-TIVI/Project-Zero-Reloaded/blob/cb55139bfb130b234a5b9f8f08411495ec515db3/Textures/Weapons/92FSX/GUI/92FSX.png)
+
+#### Statistics
 
 | Statistic | Stat | Explanation |
 |---|---|---|
 | Caliber | 9x19mm | What type of ammo the weapon uses |
 | Fire Rate | 0.15/s | How long the delay between shots is |
+| Recoil | 5° | How much firing the weapon affects accuracy cone |
+|Recoil recovery | 0.3s | How long does it take to reset accuracy after firing |
 | Capacity | 15 | How many bullets are in a single magazine |
 | Reload Speed | 2s | How long reloading the weapon takes |
+
+## Submachinegun
+
+Submachineguns are compact automatic weapons intented for close range combat. They lack in stopping power compared to rifles.
+
+### SPS-7 
+
+_The picturesque special forces submachinegun, developed after the need for a compact weapon capable of penetrating most bodyarmor. The SPS-7 features the specialized 4.6x30mm caliber ammunition designed to defeat bodyarmor. The weapon has extensive customization capabilities, featuring multiple picatinny rails and an threaded barrel._
+
+#### Gallery
+
+![alt](https://github.com/EliasLunden-TIVI/Project-Zero-Reloaded/blob/cb55139bfb130b234a5b9f8f08411495ec515db3/Textures/Weapons/SPS-7/GUI/SPS-7.png)
+
+#### Statistics
+
+| Statistic | Stat | Explanation |
+|---|---|---|
+| Caliber | 4.6x30mm | What type of ammo the weapon uses |
+| Fire Rate | 0.1/s | How long the delay between shots is |
+| Recoil | 4.5° | How much firing the weapon affects accuracy cone |
+| Recoil recovery | 0.3s | How long does it take to reset accuracy after firing |
+| Capacity | 30 | How many bullets are in a single magazine |
+| Reload Speed | 2.5s | How long reloading the weapon takes |
