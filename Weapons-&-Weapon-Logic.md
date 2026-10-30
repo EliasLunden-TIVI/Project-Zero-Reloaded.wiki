@@ -58,3 +58,26 @@ _The picturesque special forces submachinegun, developed after the need for a co
 | Recoil recovery | 0.3s | How long does it take to reset accuracy after firing |
 | Capacity | 30 | How many bullets are in a single magazine |
 | Reload Speed | 2.5s | How long reloading the weapon takes |
+
+## Shotgun
+
+Submachineguns are compact automatic weapons intented for close range combat. They lack in stopping power compared to rifles.
+
+### 870TS 
+
+_The standardized shotgun platform used internationally by civilians, law-enforcement, militaries and contractors alike. The 870 uses a sturdy, but light polymer and machined steel construction. Being the frontrunner in reliability and modularity compared to other platforms, the 870TS is also capable of firing different types of shotgun ammunition, ranging from less lethal beanbag rounds to incendiary magnesium loads._
+
+#### Gallery
+
+<img width="1600" height="400" alt="870TS-Side 1" src="https://github.com/user-attachments/assets/abd11aaa-d4a5-49c8-9783-f0a85d38cabb" />
+
+#### Statistics
+
+| Statistic | Stat | Explanation |
+|---|---|---|
+| Caliber | 12x70 | What type of ammo the weapon uses |
+| Fire Rate | 1/s | How long the delay between shots is |
+| Recoil | 10° | How much firing the weapon affects accuracy cone |
+| Recoil recovery | 0.8s | How long does it take to reset accuracy after firing |
+| Capacity | 6 | How many bullets are in a single magazine |
+| Reload Speed | 1s/Shell | How long reloading the weapon takes |
