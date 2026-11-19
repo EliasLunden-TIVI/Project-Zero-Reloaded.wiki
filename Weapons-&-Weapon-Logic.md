@@ -10,6 +10,47 @@ There are different types of reloads, depending on player input and the state of
 | Empty | Weapon is fully empty | Faster than retention, slower than Emmergency |
 | Emmergency | Weapon is empty but chambered | Fastest reload, discards all ammo |
 
+## Weapon data:
+
+Weapon data is loaded and saved into a `Dictionary` that holds values for all weapons in the game.
+
+- These values are loaded and referenced when needed during gameplay.
+
+### Weapon stats:
+
+| Statistic | Explanation |
+|---|---|
+| Caliber | What type of ammo the weapon uses |
+| Fire Rate | How long the delay between shots is |
+| Recoil | How much firing the weapon affects the accuracy cone |
+|Recoil recovery | How long it takes to reset accuracy after firing |
+| Capacity | How many bullets are in a single magazine |
+| Reload Speed | How long reloading the weapon takes |
+
+>[!NOTE]
+> Recoil and Recoil recovery stats are not yet implemented in the game.
+
+### Stat tracking: 
+
+**Example:**
+
+```GDscript
+const WEAPONS = {
+	"92FSX": {
+		"fire_rate": 0.2,
+		"fire_mode": 1,
+		"capacity": 15,
+		"reload_speed": 2,
+		"reload_type": "magazine",
+		"ammo_type": "lightAmmo",
+		"max_spread": 3, 
+		"projectile_count": 1,
+		"projectile": preload("res://Resources/Weapons/Projectiles/Projectile_9x19.tscn")
+	},
+
+
+```
+
 ## Projectiles
 
 Weapons fire different projectile types with different characteristics. The bullet type is usually referred to as "Caliber".
@@ -26,7 +67,10 @@ Weapons fire different projectile types with different characteristics. The bull
 | Velocity | How fast the projectile moves | 
 | Projectile Count | How many projectiles are there in one bullet |
 
-## Stat tracking:
+>[!NOTE]
+> Penetration stats are not yet implemented in the game.
+
+### Stat tracking:
 
 Projectile values, similarly to weapon values, are tracked through a dictionary.
 
