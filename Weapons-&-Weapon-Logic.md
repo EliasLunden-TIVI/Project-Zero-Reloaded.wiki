@@ -2,7 +2,7 @@
 
 ## Reloading
 
-There are different types of a reload, depending on player input and the state of the weapon.
+There are different types of reloads, depending on player input and the state of the weapon.
 
 | Type | Condition | Effect |
 |---|---|---|
@@ -10,8 +10,50 @@ There are different types of a reload, depending on player input and the state o
 | Empty | Weapon is fully empty | Faster than retention, slower than Emmergency |
 | Emmergency | Weapon is empty but chambered | Fastest reload, discards all ammo |
 
-# Weapons
+## Projectiles
 
+Weapons fire different projectile types with different characteristics. The bullet type is usually referred to as "Caliber".
+
+- Projectile manages weapon damage independently from the weapon itself.
+- Statistics like weapon spread are managed by the weapon independently from the projectile.
+
+### Projectile stats:
+
+| Type | Effect |
+|---|---|
+| Damage | How much damage the projectile causes to NPCs and the environment |
+| Penetration | How well the projectile penetrates enemy armor and the environment |
+| Velocity | How fast the projectile moves | 
+| Projectile Count | How many projectiles are there in one bullet |
+
+## Stat tracking:
+
+Projectile values, similarly to weapon values, are tracked through a dictionary.
+
+**Example:**
+
+```GDscript
+
+const CALIBERS = {
+	"9x19mm": {
+		"damage": 25,
+		"velocity": 150,
+		"penetration": 2,
+		"projectilecount": 1
+	},
+	
+	"4.6x30mm": {
+		"damage": 20,
+		"velocity": 250,
+		"penetration": 3,
+		"projectilecount": 1
+	}
+}
+
+```
+
+
+# Weapons
 
 ## Handgun
 
